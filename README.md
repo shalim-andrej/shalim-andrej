@@ -13,6 +13,104 @@
 
 ---
 
+### Новые сайты · WordPress и Joomla
+
+Семь самостоятельных работ: пять WordPress-сайтов и два отдельных Joomla-дизайна.
+**[Портфолио со скриншотами](https://shalim-andrej.github.io/shalim-andrej/portfolio/)** · [Коллекция адаптаций OpenCart 4 / Joomla](https://github.com/shalim-andrej/cms-landing-collection)
+
+<table><tr>
+<td width="50%" valign="top">
+
+**Москва за МКАД · интерактивная карта** · Joomla
+
+[![Москва за МКАД · интерактивная карта](portfolio/images/moskva-za-mkad-joomla.jpg)](https://moskva.free.je/)
+
+Интерактивная 3D-карта Подмосковья: растущие достопримечательности и полёты камеры.
+
+[Живой сайт](https://moskva.free.je/) · [Код и кейс](https://github.com/shalim-andrej/moskva-za-mkad-joomla)
+
+</td>
+<td width="50%" valign="top">
+
+**Хочу Знать · kinetic** · Joomla
+
+[![Хочу Знать · kinetic](portfolio/images/hochu-znat-joomla.jpg)](http://hochu-znat-joomla.free.je/)
+
+Кинетический сайт о детском любопытстве: типографика, фотоколлажи и scroll-анимация.
+
+[Живой сайт](http://hochu-znat-joomla.free.je/) · [Код и кейс](https://github.com/shalim-andrej/hochu-znat-joomla)
+
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+
+**Крошка** · WordPress
+
+[![Крошка](portfolio/images/kroshka-wordpress.jpg)](https://kroshka.site.je/)
+
+Кулинарный сайт с food-постером и интерактивными рецептами.
+
+[Живой сайт](https://kroshka.site.je/) · [Код и кейс](https://github.com/shalim-andrej/kroshka-wordpress)
+
+</td>
+<td width="50%" valign="top">
+
+**Обжито** · WordPress
+
+[![Обжито](portfolio/images/obzhito-wordpress.jpg)](https://obzhito.site.je/)
+
+Интерьерный лендинг с анимированным преображением одной комнаты.
+
+[Живой сайт](https://obzhito.site.je/) · [Код и кейс](https://github.com/shalim-andrej/obzhito-wordpress)
+
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+
+**Яндекс продажи** · WordPress
+
+[![Яндекс продажи](portfolio/images/yandex-prodazhi-wordpress.jpg)](https://yandex-prodachi.site.je/)
+
+Промолендинг подборок находок с четырёх маркетплейсов.
+
+[Живой сайт](https://yandex-prodachi.site.je/) · [Код и кейс](https://github.com/shalim-andrej/yandex-prodazhi-wordpress)
+
+</td>
+<td width="50%" valign="top">
+
+**Москва за МКАД · фотомаршруты** · WordPress
+
+[![Москва за МКАД · фотомаршруты](portfolio/images/moskva-za-mkad-wordpress.jpg)](https://moskva-za-mkad.site.je/)
+
+Путешествия по Подмосковью: фотообложка, маршруты и редакционная подача.
+
+[Живой сайт](https://moskva-za-mkad.site.je/) · [Код и кейс](https://github.com/shalim-andrej/moskva-za-mkad-wordpress)
+
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+
+**Хочу Знать** · WordPress
+
+[![Хочу Знать](portfolio/images/hochu-znat-wordpress.jpg)](https://hochu-znat.site.je/)
+
+Сайт о развитии дошкольников: игры, занятия и переход в MAX.
+
+[Живой сайт](https://hochu-znat.site.je/) · [Код и кейс](https://github.com/shalim-andrej/hochu-znat-wordpress)
+
+</td>
+</tr></table>
+
+В каждом репозитории: исходники, установочный ZIP, README, desktop/mobile-скриншоты, статическое демо и сведения о сторонних материалах. Это портфолио-проекты; коммерческие результаты не выдумываются. OpenCart-адаптации — лендинги, не полные магазинные темы.
+
+---
+
 ### 🛒 Магазины
 
 | Проект | Ниша | Смотреть |
@@ -56,7 +154,7 @@
 
 ### 🔧 Технологии
 
-`Next.js` `React` `TypeScript` `OpenCart 3` `WordPress` `JavaScript` `HTML/CSS` `PostgreSQL` `Firebase` `Tailwind CSS` `Schema.org` `Python` `OpenCV` `ffmpeg`
+`Next.js` `React` `TypeScript` `OpenCart 3/4` `WordPress` `Joomla 5/6` `Three.js` `GSAP` `JavaScript` `HTML/CSS` `PostgreSQL` `Firebase` `Tailwind CSS` `Schema.org` `Python` `OpenCV` `ffmpeg`
 
 ### 📫 Контакты
 
