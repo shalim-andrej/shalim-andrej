@@ -158,6 +158,6 @@
 
 ### 📫 Контакты
 
-- 💬 **MAX:** [Написать мне](https://max.ru/id591002056026_biz2)
+- 💬 **MAX:** [Написать мне](https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM)
 - ✉️ **Почта:** shalim.andrej@mail.ru
 - 🤝 **Заказать сайт:** [Kwork]()
